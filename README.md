@@ -1,6 +1,6 @@
 ![NPM Version](https://img.shields.io/npm/v/%40fabric-msft%2Fsvg-icons?label=svg-icons)
 
-# fabric-icons (12.0.0)
+# fabric-icons (13.0.0)
 
 ## Workloads
 
@@ -1813,6 +1813,17 @@
 ![folder_table_24_filled.svg](node_modules/@fabric-msft/svg-icons/svg/folder_table_24_filled.svg)
 ![folder_table_24_regular.svg](node_modules/@fabric-msft/svg-icons/svg/folder_table_24_regular.svg)
 
+### function_set
+
+![function_set_16_filled.svg](node_modules/@fabric-msft/svg-icons/svg/function_set_16_filled.svg)
+![function_set_16_regular.svg](node_modules/@fabric-msft/svg-icons/svg/function_set_16_regular.svg)
+![function_set_20_filled.svg](node_modules/@fabric-msft/svg-icons/svg/function_set_20_filled.svg)
+![function_set_20_regular.svg](node_modules/@fabric-msft/svg-icons/svg/function_set_20_regular.svg)
+![function_set_24_filled.svg](node_modules/@fabric-msft/svg-icons/svg/function_set_24_filled.svg)
+![function_set_24_regular.svg](node_modules/@fabric-msft/svg-icons/svg/function_set_24_regular.svg)
+![function_set_32_filled.svg](node_modules/@fabric-msft/svg-icons/svg/function_set_32_filled.svg)
+![function_set_32_regular.svg](node_modules/@fabric-msft/svg-icons/svg/function_set_32_regular.svg)
+
 ### funnel
 
 ![funnel_20_filled.svg](node_modules/@fabric-msft/svg-icons/svg/funnel_20_filled.svg)
@@ -2029,6 +2040,13 @@
 ![lock_closed_sql_16_regular.svg](node_modules/@fabric-msft/svg-icons/svg/lock_closed_sql_16_regular.svg)
 ![lock_closed_sql_20_filled.svg](node_modules/@fabric-msft/svg-icons/svg/lock_closed_sql_20_filled.svg)
 ![lock_closed_sql_20_regular.svg](node_modules/@fabric-msft/svg-icons/svg/lock_closed_sql_20_regular.svg)
+
+### map_pitch
+
+![map_pitch_16_filled.svg](node_modules/@fabric-msft/svg-icons/svg/map_pitch_16_filled.svg)
+![map_pitch_16_regular.svg](node_modules/@fabric-msft/svg-icons/svg/map_pitch_16_regular.svg)
+![map_pitch_20_filled.svg](node_modules/@fabric-msft/svg-icons/svg/map_pitch_20_filled.svg)
+![map_pitch_20_regular.svg](node_modules/@fabric-msft/svg-icons/svg/map_pitch_20_regular.svg)
 
 ### match_category
 
